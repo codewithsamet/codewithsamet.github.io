@@ -4,71 +4,172 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CodeWithSamet - Proje Portfolyosu</title>
+    <meta name="description" content="CodeWithSamet açık kaynaklı Windows masaüstü uygulamaları, yapay zeka araçları ve güvenlik projeleri.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-blue-600 selection:text-white">
+<body class="bg-slate-950 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-blue-600 selection:text-white flex flex-col min-h-screen">
 
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-blue-600/15 blur-[140px] rounded-full pointer-events-none"></div>
-    <div class="absolute top-[40%] right-[-10%] w-[400px] h-[400px] bg-indigo-600/10 blur-[150px] rounded-full pointer-events-none"></div>
+    <!-- Arka Plan Işık Efektleri -->
+    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-[650px] h-[350px] bg-blue-600/15 blur-[140px] rounded-full pointer-events-none"></div>
+    <div class="fixed top-[45%] right-[-10%] w-[420px] h-[420px] bg-indigo-600/10 blur-[150px] rounded-full pointer-events-none"></div>
 
-    <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between relative z-10 border-b border-slate-900/80 backdrop-blur-md">
-        <div class="flex items-center space-x-3">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center shadow-lg shadow-blue-500/40">
-                <i class="fa-solid fa-code text-white text-lg"></i>
+    <!-- Üst Menü -->
+    <header class="sticky top-0 z-30 bg-slate-950/80 border-b border-slate-900/80 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center shadow-lg shadow-blue-500/30 group-hover:scale-105 transition">
+                    <i class="fa-solid fa-code text-white text-lg"></i>
+                </div>
+                <span class="text-xl font-bold tracking-wide">CodeWith<span class="text-blue-500">Samet</span></span>
+            </a>
+            <div class="flex items-center space-x-3">
+                <a href="https://youtube.com/@CodeWithSamet" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-red-600 hover:border-red-500 transition">
+                    <i class="fa-brands fa-youtube text-lg"></i>
+                </a>
+                <a href="https://github.com/codewithsamet" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-800 hover:border-slate-700 transition">
+                    <i class="fa-brands fa-github text-lg"></i>
+                </a>
             </div>
-            <span class="text-xl font-bold tracking-wide">CodeWith<span class="text-blue-500">Samet</span></span>
-        </div>
-        <div class="flex items-center space-x-4">
-            <a href="https://youtube.com/@CodeWithSamet" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-red-600 transition"><i class="fa-brands fa-youtube text-lg"></i></a>
-            <a href="https://github.com/codewithsamet" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-800 transition"><i class="fa-brands fa-github text-lg"></i></a>
         </div>
     </header>
 
-    <section class="max-w-4xl mx-auto px-6 pt-24 pb-16 text-center relative z-10">
-        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8">
-            Kodla, Geliştir ve <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Keşfet.</span>
+    <!-- Kahraman (Hero) Alanı -->
+    <section class="max-w-4xl mx-auto px-6 pt-20 pb-12 text-center relative z-10">
+        <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-medium mb-6 animate-float">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Açık Kaynak &amp; VirusTotal Doğrulamalı Yazılımlar</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+            Kodla, Geliştir ve <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-400 to-purple-500">Keşfet.</span>
         </h1>
-        <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto">
-            YouTube kanalımda geliştirdiğim tüm açık kaynaklı araçları ve projeleri buradan inceleyebilir, VirusTotal güvenlik raporlarıyla güvenle indirebilirsin.
+        <p class="text-slate-400 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+            Geliştirdiğim tüm masaüstü uygulamalarını ve açık kaynaklı araçları buradan inceleyebilir, VirusTotal güvenlik raporlarını kontrol ederek güvenle indirebilirsin.
         </p>
     </section>
 
-    <section class="max-w-6xl mx-auto px-6 py-12 relative z-10">
-        <div id="projects-grid" class="grid md:grid-cols-2 gap-8"></div>
+    <!-- Kategori Filtreleri -->
+    <section class="max-w-6xl mx-auto px-6 pb-4 relative z-10 w-full">
+        <div id="filter-bar" class="flex flex-wrap items-center justify-center gap-2.5">
+            <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-blue-600 text-white border border-blue-500 transition cursor-pointer">Tümü</button>
+            <button data-filter="Güvenlik" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-900/80 text-slate-400 hover:text-white border border-slate-800 transition cursor-pointer">Güvenlik</button>
+            <button data-filter="AI" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-900/80 text-slate-400 hover:text-white border border-slate-800 transition cursor-pointer">Yapay Zeka (AI)</button>
+            <button data-filter="Sistem" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-900/80 text-slate-400 hover:text-white border border-slate-800 transition cursor-pointer">Sistem</button>
+            <button data-filter="Web" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-900/80 text-slate-400 hover:text-white border border-slate-800 transition cursor-pointer">Web</button>
+        </div>
     </section>
+
+    <!-- Projeler Grid -->
+    <main class="max-w-6xl mx-auto px-6 py-10 relative z-10 flex-1 w-full">
+        <div id="projects-grid" class="grid md:grid-cols-2 gap-8"></div>
+    </main>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="border-t border-slate-900/80 bg-slate-950/60 backdrop-blur-md relative z-10 mt-12">
+        <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>&copy; 2026 <span class="text-slate-300 font-semibold">CodeWithSamet</span>. Tüm hakları saklıdır.</p>
+            <div class="flex items-center space-x-5">
+                <a href="https://github.com/codewithsamet" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">GitHub</a>
+                <a href="https://youtube.com/@CodeWithSamet" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">YouTube</a>
+            </div>
+        </div>
+    </footer>
 
     <script src="projects.data.js"></script>
     <script>
-        const grid = document.getElementById('projects-grid');
-        projectsData.forEach(project => {
-            const card = document.createElement('div');
-            card.className = `group bg-slate-900/40 border border-slate-800/80 p-8 rounded-3xl flex flex-col justify-between hover:border-${project.accentColor}-500/60 hover:bg-slate-900/80 transition-all duration-300 shadow-xl shadow-black/40 relative overflow-hidden`;
-            
-            let warningHTML = project.warningText ? `
-                <div class="mb-6 p-3.5 bg-amber-500/10 border border-amber-500/20 rounded-2xl flex items-start space-x-3 text-xs text-amber-300/90 leading-relaxed">
-                    <i class="fa-solid fa-triangle-exclamation text-amber-400 mt-0.5 shrink-0"></i>
-                    <span>${project.warningText}</span>
-                </div>` : '';
+        const accentMap = {
+            blue: {
+                borderHover: "hover:border-blue-500/60",
+                buttonBg: "bg-blue-600 hover:bg-blue-500 shadow-lg shadow-blue-600/20"
+            },
+            cyan: {
+                borderHover: "hover:border-cyan-500/60",
+                buttonBg: "bg-cyan-600 hover:bg-cyan-500 shadow-lg shadow-cyan-600/20"
+            },
+            indigo: {
+                borderHover: "hover:border-indigo-500/60",
+                buttonBg: "bg-indigo-600 hover:bg-indigo-500 shadow-lg shadow-indigo-600/20"
+            },
+            orange: {
+                borderHover: "hover:border-orange-500/60",
+                buttonBg: "bg-orange-600 hover:bg-orange-500 shadow-lg shadow-orange-600/20"
+            }
+        };
 
-            card.innerHTML = `
-                <div>
-                    <div class="flex items-center justify-between mb-6">
-                        <span class="${project.categoryBg} text-xs font-semibold px-3.5 py-1.5 rounded-full border">${project.category}</span>
-                        <span class="text-slate-500 text-sm font-mono">${project.version}</span>
+        function escapeHTML(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        const grid = document.getElementById('projects-grid');
+
+        function renderProjects(filter = "all") {
+            grid.innerHTML = "";
+            const filtered = filter === "all"
+                ? projectsData
+                : projectsData.filter(p => p.filterTag === filter);
+
+            filtered.forEach(project => {
+                const theme = accentMap[project.accentColor] || accentMap.blue;
+                const card = document.createElement('div');
+                card.className = `group bg-slate-900/40 border border-slate-800/80 p-8 rounded-3xl flex flex-col justify-between ${theme.borderHover} hover:bg-slate-900/80 transition-all duration-300 shadow-xl shadow-black/40 relative overflow-hidden`;
+
+                const newBadgeHTML = project.isNew
+                    ? `<span class="bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[11px] font-semibold px-2.5 py-0.5 rounded-full">Yeni</span>`
+                    : "";
+
+                const warningHTML = project.warningText ? `
+                    <div class="mb-6 p-3.5 bg-amber-500/10 border border-amber-500/20 rounded-2xl flex items-start space-x-3 text-xs text-amber-300/90 leading-relaxed">
+                        <i class="fa-solid fa-triangle-exclamation text-amber-400 mt-0.5 shrink-0"></i>
+                        <span>${escapeHTML(project.warningText)}</span>
+                    </div>` : '';
+
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-6 gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="${escapeHTML(project.categoryBg)} text-xs font-semibold px-3.5 py-1.5 rounded-full border">${escapeHTML(project.category)}</span>
+                                ${newBadgeHTML}
+                            </div>
+                            <span class="text-slate-500 text-sm font-mono">${escapeHTML(project.version)}</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-slate-100 group-hover:text-white transition">${escapeHTML(project.title)}</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">${escapeHTML(project.description)}</p>
+                        ${warningHTML}
                     </div>
-                    <h3 class="text-2xl font-bold mb-3 text-slate-100">${project.title}</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-6">${project.description}</p>
-                    ${warningHTML}
-                </div>
-                <div class="space-y-3">
-                    <a href="${project.downloadLink}" class="block bg-${project.accentColor}-600 hover:bg-${project.accentColor}-500 text-white text-center py-3.5 rounded-2xl text-sm font-semibold transition">İndir (.exe)</a>
-                    <a href="${project.virusTotalLink}" target="_blank" class="block bg-slate-800/60 hover:bg-slate-800 text-slate-300 hover:text-white text-center py-2.5 rounded-xl text-xs font-medium border border-slate-700/60 transition">Güvenlik Raporu</a>
-                </div>
-            `;
-            grid.appendChild(card);
+                    <div class="space-y-3 pt-2">
+                        <a href="${escapeHTML(project.downloadLink)}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 ${theme.buttonBg} text-white text-center py-3.5 rounded-2xl text-sm font-semibold transition">
+                            <i class="fa-solid fa-download"></i>
+                            <span>İndir (.exe)</span>
+                        </a>
+                        <a href="${escapeHTML(project.virusTotalLink)}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-slate-800/60 hover:bg-slate-800 text-slate-300 hover:text-white text-center py-2.5 rounded-xl text-xs font-medium border border-slate-700/60 transition">
+                            <i class="fa-solid fa-shield-check text-emerald-400"></i>
+                            <span>VirusTotal Güvenlik Raporu</span>
+                        </a>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-blue-600', 'text-white', 'border-blue-500');
+                    b.classList.add('bg-slate-900/80', 'text-slate-400', 'border-slate-800');
+                });
+                btn.classList.remove('bg-slate-900/80', 'text-slate-400', 'border-slate-800');
+                btn.classList.add('bg-blue-600', 'text-white', 'border-blue-500');
+                renderProjects(btn.dataset.filter);
+            });
         });
+
+        renderProjects();
     </script>
 </body>
 </html>
