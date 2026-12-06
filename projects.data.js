@@ -1,5 +1,16 @@
 const projectsData = [
     {
+        title: "KeyVault",
+        version: "v1.0",
+        category: "Python / Güvenlik",
+        categoryBg: "bg-blue-500/10 text-blue-400 border-blue-500/20",
+        description: "Parolalarınızı, notlarınızı, kartlarınızı, kimliklerinizi, dosyalarınızı ve TOTP kodlarınızı yerel ortamda güvenle saklayan; SHA-256 kurtarma kodu, masaüstüne tek tıkla kurtarma dosyası oluşturma, kademeli gecikme koruması ve SIFIRLA temiz sıfırlama akışına sahip masaüstü kasa uygulaması.",
+        downloadLink: "https://github.com/codewithsamet/codewithsamet.github.io/releases/tag/keyvault-v1.0",
+        virusTotalLink: "https://www.virustotal.com/gui/file/a630a6aa70ec73ebad9a9f97f4b38f24d6b62c14afa25f3280d6b3ae31066dca?nocache=1",
+        accentColor: "blue",
+        warningText: "Not: Bazı antivirüs motorlarının verdiği uyarı, Python ile paketlenen masaüstü uygulamalarında sıkça görülen tipik bir yanlış alarmdır (false positive). Kurtarma dosyasını güvenli bir yere taşıdıktan sonra masaüstünden silmeniz önerilir."
+    },
+    {
         title: "SmartNotes Pro",
         version: "v1.0",
         category: "Python / AI",
