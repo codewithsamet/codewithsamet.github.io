@@ -1,9 +1,22 @@
 const projectsData = [
     {
+        title: "MindAI",
+        version: "v1.0",
+        filterTag: "AI",
+        isNew: true,
+        category: "Python / AI",
+        categoryBg: "bg-blue-500/10 text-blue-400 border-blue-500/20",
+        description: "Farklı yapay zeka sağlayıcılarını ve modellerini ayrı ayrı uygulamalar açmadan tek masaüstü panelinde birleştiren; kalıcı sohbet geçmişi, sesli giriş/yanıt ve yeni kullanıcılar için temiz başlangıç altyapısına sahip akıllı masaüstü asistanı.",
+        downloadLink: "https://github.com/codewithsamet/codewithsamet.github.io/releases/tag/mindai-v1.0",
+        virusTotalLink: "https://www.virustotal.com/gui/file/f9b08e3f4a00bb5a3669ba875da7eec7b8d9c92730c30fb482c037d1ae904717?nocache=1",
+        accentColor: "blue",
+        warningText: "Not: Bazı antivirüs motorlarının verdiği uyarı, Python ile paketlenen masaüstü uygulamalarında sıkça görülen tipik bir yanlış alarmdır (false positive)."
+    },
+    {
         title: "KeyVault",
         version: "v1.0",
         filterTag: "Güvenlik",
-        isNew: true,
+        isNew: false,
         category: "Python / Güvenlik",
         categoryBg: "bg-cyan-500/10 text-cyan-400 border-cyan-500/20",
         description: "Parolalarınızı, notlarınızı, kartlarınızı, kimliklerinizi, dosyalarınızı ve TOTP kodlarınızı yerel ortamda güvenle saklayan; SHA-256 kurtarma kodu, masaüstüne tek tıkla kurtarma dosyası oluşturma, kademeli gecikme koruması ve SIFIRLA temiz sıfırlama akışına sahip masaüstü kasa uygulaması.",
